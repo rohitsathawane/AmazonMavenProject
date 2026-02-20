@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Test case is pass]]>
+    </line>
+    <line>
+      <![CDATA[Test case is pass]]>
+    </line>
+    <line>
+      <![CDATA[Test case is pass]]>
+    </line>
+    <line>
+      <![CDATA[Test case is pass]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-02-16T09:32:23 IST" name="Suite" finished-at="2026-02-16T09:33:48 IST" duration-ms="84530">
+    <groups>
+    </groups>
+    <test started-at="2026-02-16T09:32:23 IST" name="Test" finished-at="2026-02-16T09:33:48 IST" duration-ms="84530">
+      <class name="Mymavnpackage.mvntesting.TestCase4LoginAddToCart">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:Mymavnpackage.mvntesting.TestCase4LoginAddToCart@3857f613]" started-at="2026-02-16T09:33:17 IST" name="launch" finished-at="2026-02-16T09:33:20 IST" duration-ms="2875" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredentails()[pri:0, instance:Mymavnpackage.mvntesting.TestCase4LoginAddToCart@3857f613]" started-at="2026-02-16T09:33:20 IST" name="withValidCredentails" finished-at="2026-02-16T09:33:45 IST" duration-ms="25049" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Test case is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentails -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Mymavnpackage.mvntesting.TestCase4LoginAddToCart@3857f613]" started-at="2026-02-16T09:33:45 IST" name="quit" finished-at="2026-02-16T09:33:48 IST" duration-ms="2686" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Mymavnpackage.mvntesting.TestCase4LoginAddToCart -->
+      <class name="Mymavnpackage.mvntesting.TestCase1_LoginToAmazon">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:Mymavnpackage.mvntesting.TestCase1_LoginToAmazon@1d296da]" started-at="2026-02-16T09:32:23 IST" name="launch" finished-at="2026-02-16T09:32:27 IST" duration-ms="3671" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredentails()[pri:0, instance:Mymavnpackage.mvntesting.TestCase1_LoginToAmazon@1d296da]" started-at="2026-02-16T09:32:27 IST" name="withValidCredentails" finished-at="2026-02-16T09:32:37 IST" duration-ms="9622" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Test case is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentails -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Mymavnpackage.mvntesting.TestCase1_LoginToAmazon@1d296da]" started-at="2026-02-16T09:32:37 IST" name="quit" finished-at="2026-02-16T09:32:40 IST" duration-ms="2764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Mymavnpackage.mvntesting.TestCase1_LoginToAmazon -->
+      <class name="Mymavnpackage.mvntesting.TestCase3LoginSearching">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:Mymavnpackage.mvntesting.TestCase3LoginSearching@489115ef]" started-at="2026-02-16T09:32:57 IST" name="launch" finished-at="2026-02-16T09:32:59 IST" duration-ms="2408" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredentails()[pri:0, instance:Mymavnpackage.mvntesting.TestCase3LoginSearching@489115ef]" started-at="2026-02-16T09:32:59 IST" name="withValidCredentails" finished-at="2026-02-16T09:33:14 IST" duration-ms="14476" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Test case is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentails -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Mymavnpackage.mvntesting.TestCase3LoginSearching@489115ef]" started-at="2026-02-16T09:33:14 IST" name="quit" finished-at="2026-02-16T09:33:17 IST" duration-ms="2656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Mymavnpackage.mvntesting.TestCase3LoginSearching -->
+      <class name="Mymavnpackage.mvntesting.TestCase2_LoginToAmazon_Logout">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:Mymavnpackage.mvntesting.TestCase2_LoginToAmazon_Logout@15de0b3c]" started-at="2026-02-16T09:32:40 IST" name="launch" finished-at="2026-02-16T09:32:43 IST" duration-ms="2275" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredentailsLogout()[pri:0, instance:Mymavnpackage.mvntesting.TestCase2_LoginToAmazon_Logout@15de0b3c]" started-at="2026-02-16T09:32:43 IST" name="withValidCredentailsLogout" finished-at="2026-02-16T09:32:54 IST" duration-ms="11358" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Test case is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentailsLogout -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Mymavnpackage.mvntesting.TestCase2_LoginToAmazon_Logout@15de0b3c]" started-at="2026-02-16T09:32:54 IST" name="quit" finished-at="2026-02-16T09:32:57 IST" duration-ms="2834" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Mymavnpackage.mvntesting.TestCase2_LoginToAmazon_Logout -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
